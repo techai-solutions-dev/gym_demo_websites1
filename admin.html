@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>VELORA — Admin Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body class="admin-body">
+<div class="admin-layout">
+  <aside class="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">V</span> VELORA</a>
+    <nav class="side-links"><a class="active" href="#overview">▦ &nbsp; Overview</a><a href="#members">♙ &nbsp; Members</a><a href="#dues">₹ &nbsp; Fee & dues</a><a href="#enquiries">✉ &nbsp; Enquiries</a><a href="index.html">↗ &nbsp; View website</a></nav>
+    <p style="color:#bdb6a7;font-size:.78rem;line-height:1.6;margin-top:45px">ADMIN PREVIEW<br>Static demo dashboard</p>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-top"><div><div class="kicker">Sunday, 20 December 2026 · Admin panel</div><h1>Good evening, Admin.</h1><p class="sub">Here's a snapshot of your gym operations.</p></div><a class="btn" href="index.html">View customer site ↗</a></div>
+    <section id="overview" class="admin-grid">
+      <div class="stat"><span>Total members</span><strong>248</strong></div>
+      <div class="stat"><span>Active members</span><strong>216</strong></div>
+      <div class="stat"><span>New this month</span><strong>18</strong></div>
+      <div class="stat"><span>Pending monthly dues</span><strong>₹32,500</strong></div>
+    </section>
+    <section class="panel" id="dues"><h2>Monthly fee status</h2><div class="table-wrap"><table><thead><tr><th>Member</th><th>Plan</th><th>Due date</th><th>Amount</th><th>Status</th></tr></thead><tbody>
+      <tr><td>Arjun Sharma</td><td>Monthly</td><td>05 Dec 2026</td><td>₹1,499</td><td><span class="status paid">Paid</span></td></tr>
+      <tr><td>Priya Singh</td><td>Quarterly</td><td>08 Dec 2026</td><td>₹3,999</td><td><span class="status paid">Paid</span></td></tr>
+      <tr><td>Rahul Verma</td><td>Monthly</td><td>12 Dec 2026</td><td>₹1,499</td><td><span class="status due">Unpaid</span></td></tr>
+      <tr><td>Neha Kumari</td><td>Monthly + PT</td><td>14 Dec 2026</td><td>₹3,499</td><td><span class="status due">Unpaid</span></td></tr>
+      <tr><td>Vikash Kumar</td><td>Yearly</td><td>18 Dec 2026</td><td>₹13,999</td><td><span class="status pending">Pending</span></td></tr>
+    </tbody></table></div></section>
+    <div class="admin-columns">
+      <section class="panel" id="members"><h2>Recent & new customers</h2><div class="table-wrap"><table><thead><tr><th>Name</th><th>Joined</th><th>Plan</th><th>Fee status</th></tr></thead><tbody>
+        <tr><td>Ananya Das</td><td>19 Dec 2026</td><td>Monthly</td><td><span class="status paid">Paid</span></td></tr>
+        <tr><td>Rohit Raj</td><td>18 Dec 2026</td><td>Quarterly</td><td><span class="status pending">Pending</span></td></tr>
+        <tr><td>Meera Patel</td><td>17 Dec 2026</td><td>Yearly</td><td><span class="status paid">Paid</span></td></tr>
+        <tr><td>Aman Ali</td><td>16 Dec 2026</td><td>Monthly + PT</td><td><span class="status due">Unpaid</span></td></tr>
+      </tbody></table></div></section>
+      <section class="panel" id="enquiries"><h2>Customer enquiries</h2>
+        <div style="display:grid;gap:16px">
+          <div><strong>Simran K.</strong> <span class="status pending">New</span><p class="sub" style="margin:5px 0">Interested in quarterly plan + personal trainer.</p><small>Today · 11:20 AM</small></div>
+          <hr style="border:0;border-top:1px solid #eee8e0;width:100%">
+          <div><strong>Mohit S.</strong> <span class="status pending">Follow-up</span><p class="sub" style="margin:5px 0">Asked about gym timings and monthly fees.</p><small>Yesterday · 4:10 PM</small></div>
+          <hr style="border:0;border-top:1px solid #eee8e0;width:100%">
+          <div><strong>Riya P.</strong> <span class="status pending">New</span><p class="sub" style="margin:5px 0">Wants to book a trial session.</p><small>Yesterday · 1:45 PM</small></div>
+        </div>
+      </section>
+    </div>
+    <p class="note">Important: this is a front-end visual demo with sample records. HTML/CSS alone cannot securely log in an admin, store customers, calculate live dues, process payments, or update fee status. Those features need a backend, database and a payment provider integration.</p>
+  </main>
+</div>
+</body></html>
